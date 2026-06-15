@@ -56,7 +56,7 @@ jobs:
       - name: Install uv
         run: pip install uv
 
-      - uses: databricks/setup-cli@bdb89f81c11a5bd647fd55b585b7c396ec68a25a # v1.0.0
+      - uses: databricks/setup-cli@91c0e1288666157b6b95ae3bb2b8742dd55eb985 # v1.3.0
 
       - name: Validate bundle
         run: databricks bundle validate --target dev
